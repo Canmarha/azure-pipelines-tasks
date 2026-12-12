@@ -25,7 +25,7 @@
     "appcenter-cli": "3.0.3",
     "azure-devops-node-api": "^11.1.0",
     "azure-pipelines-task-lib": "^4.13.0",
-    "glob": "^7.0.6",
+    "glob": "^14.0.6",
     "patch-package": "^8.0.0"
   },
   "devDependencies": {
