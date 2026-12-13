@@ -15,7 +15,7 @@
     "azure-pipelines-tasks-utility-common": "^3.270.0",
     "brace-expansion": "^5.0.4",
     "browserify-mime": "1.2.9",
-    "glob": "7.1.2",
+    "glob": "15.0.0",
     "q": "1.4.1",
     "semver": "^7.6.3",
     "typed-rest-client": "^1.8.9",
